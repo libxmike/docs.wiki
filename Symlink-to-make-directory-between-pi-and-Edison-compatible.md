@@ -1,0 +1,1 @@
+Symlink to make directory between pi and Edison compatible
