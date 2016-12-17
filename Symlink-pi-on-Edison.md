@@ -10,4 +10,4 @@ sudo ln -s /home/edison /home/pi
 
 now you can you your command across every rig
 
-![RasPi Check](http://imgur.com/M5wW753)
+![RasPi Check](http://i.imgur.com/M5wW753.png)
